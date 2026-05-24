@@ -1,0 +1,41 @@
+{
+  "name": "jewelry-ecommerce-backend",
+  "version": "1.0.0",
+  "description": "Backend for Jewelry E-Commerce with Live Pricing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed-admin": "node seedAdmin.js",
+    "make-admin": "node makeAdmin.js",
+    "seed-products": "node seedProducts.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "jewelry",
+    "ecommerce",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.0.1",
+    "firebase-admin": "^13.6.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.20.4",
+    "node-cron": "^3.0.3",
+    "razorpay": "^2.9.2",
+    "stripe": "^14.25.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "type": "commonjs"
+}
